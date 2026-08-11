@@ -36,4 +36,5 @@ public class WelcomerTest {
     public void testHunterReplyContainsWord() {
         String reply = welcomer.getHunterReply();
         assertTrue(reply.toLowerCase().contains("hunter"), "Реплика должна содержать слово 'hunter'");
+	}
 }
