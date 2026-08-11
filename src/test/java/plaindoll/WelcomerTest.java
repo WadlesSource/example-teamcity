@@ -33,8 +33,7 @@ public class WelcomerTest {
 		assertThat(welcomer.saySome(), containsString("something"));
 	}
 	 @Test
-    public void testHunterReplyContainsWord() {
-        String reply = welcomer.getHunterReply();
-        assertTrue(reply.toLowerCase().contains("hunter"), "Реплика должна содержать слово 'hunter'");
+	public void welcomerSaysHunterReply(){
+		assertThat(welcomer.getHunterReply(), containsString("hunter"));
 	}
 }
